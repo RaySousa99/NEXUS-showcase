@@ -4,7 +4,9 @@
 
 🔒 **Código-fonte proprietário.** Este repositório é uma vitrine do projeto. O código fica em repositório privado e o produto será oferecido por assinatura.
 
-<!-- Adicionar aqui: GIF da esfera animada (repouso → escutando → falando) -->
+![N.E.X.U.S. — esfera de favos hexagonais com plasma laranja](assets/nexus-banner.png)
+
+<sub>Arte conceitual da esfera, identidade visual do N.E.X.U.S. Versão animada em desenvolvimento.</sub>
 
 ## O que é
 
