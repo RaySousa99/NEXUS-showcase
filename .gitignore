@@ -1,0 +1,10 @@
+# Nunca colocar código ou segredos do produto aqui
+.env
+.env.*
+*.key
+*.pem
+src/
+core/
+.DS_Store
+Thumbs.db
+desktop.ini
